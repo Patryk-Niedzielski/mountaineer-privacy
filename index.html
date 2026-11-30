@@ -23,7 +23,7 @@
 <body>
 <main>
 <h1>MOUNT<span>A</span>INEER — Privacy Policy</h1>
-<p class="updated">Last updated: 17 November 2026</p>
+<p class="updated">Last updated: 30 November 2026</p>
 
 <div class="card">
 <p>MOUNTAINEER is a multiplayer virtual reality climbing game for Meta Quest headsets. This policy explains what data the game uses, why, who it is shared with, and the choices you have. We collect as little as possible: the game has <strong>no advertising, no analytics or tracking, and we never sell data</strong>.</p>
@@ -55,9 +55,12 @@ Contact for any privacy question or request: <a href="mailto:pati.niedzielski@gm
 <tr><td><strong>Reports</strong> you send about another player: their player ID and nickname, the reason you chose, room code and map</td>
     <td>Keeping the game safe (moderation, bans).</td>
     <td>Stored in PlayFab for up to 12 months, then deleted.</td></tr>
-<tr><td><strong>Meta platform</strong>: entitlement (that you own the game) and your Meta account age category</td>
-    <td>Store licence check required by Meta; turning on protections for younger players (see section 4).</td>
-    <td>Checked by the Meta Platform SDK at launch. The age category is kept only in memory on the headset and is never sent to us or stored.</td></tr>
+<tr><td><strong>User ID</strong> (Meta Horizon Platform feature): the ID of the Meta account you are logged in with</td>
+    <td>Used only for the entitlement check required by Meta: when the game starts, the Meta Platform SDK checks that this Meta account owns MOUNTAINEER. A copy that is not owned closes.</td>
+    <td>Handled by the Meta Platform SDK on the headset and Meta's servers. The game does <strong>not</strong> read it into its own data, store it, send it to us or to any other provider, or link it to your game account.</td></tr>
+<tr><td><strong>User Age Group</strong> (Meta Horizon Platform feature): the age group of your Meta account (child, teen or adult)</td>
+    <td>Used only to turn on the protections for younger players described in section 4.</td>
+    <td>Read by the Meta Platform SDK when the game starts and kept only in the headset's memory while the game runs. It is <strong>never stored, never sent to us</strong> or to any other provider, and it is gone when you close the game.</td></tr>
 <tr><td><strong>Game progress and settings</strong>: coins, unlocked mountains, owned items, turn settings, muted players</td>
     <td>Your progress and preferences.</td>
     <td>Stored only on your headset. Uninstalling the game deletes them.</td></tr>
@@ -91,14 +94,26 @@ Contact for any privacy question or request: <a href="mailto:pati.niedzielski@gm
 <h2>6. Your rights and choices</h2>
 <ul>
 <li>Mute any player in the room board; turn off the microphone or body tracking permission in Quest settings.</li>
-<li>You can ask us to access, correct or delete your data (including your PlayFab account and reports about you), or object to processing. Write to <a href="mailto:pati.niedzielski@gmail.com">pati.niedzielski@gmail.com</a> and include your player ID from <em>MOUNT OS → ABOUT</em>. We answer within 30 days.</li>
+<li>You can ask us to access or correct your data, or object to processing. Write to <a href="mailto:pati.niedzielski@gmail.com">pati.niedzielski@gmail.com</a>. We answer within 30 days.</li>
+<li>To have your data <strong>deleted</strong>, follow the steps in section 7.</li>
 <li>You can also complain to your data protection authority (in Poland: the President of the Personal Data Protection Office, UODO).</li>
 </ul>
 
-<h2>7. Security</h2>
+<h2 id="delete">7. How to delete your data</h2>
+<section>
+<p>You can ask for all the data we hold about you to be deleted at any time, free of charge:</p>
+<ol>
+<li>In the game, open <em>MOUNT OS → ABOUT</em> and note your <strong>player ID</strong>.</li>
+<li>Send an email to <a href="mailto:pati.niedzielski@gmail.com?subject=MOUNTAINEER%20data%20deletion%20request">pati.niedzielski@gmail.com</a> with the subject <strong>"MOUNTAINEER data deletion request"</strong> and your player ID (if you cannot find it, give your nickname and roughly when you last played).</li>
+<li>Within 30 days we delete your PlayFab game account (player ID, device-derived identifier, nickname) and the reports that name you, and we reply to confirm. A ban record may be kept only as long as the ban lasts, to keep other players safe.</li>
+</ol>
+<p>Data kept on your headset (progress, coins, items, settings, nickname) is deleted when you uninstall MOUNTAINEER. Voice, avatar movement, your Meta User ID and your User Age Group are never stored by us, so there is nothing of them to delete. Data held by Meta about your Meta account can be managed or deleted in your Meta account settings (<a href="https://accountscenter.meta.com/">Meta Accounts Center</a>).</p>
+</section>
+
+<h2>8. Security</h2>
 <p>Data is sent over encrypted connections to the providers above. We keep only what is described here and delete it when it is no longer needed.</p>
 
-<h2>8. Changes</h2>
+<h2>9. Changes</h2>
 <p>If this policy changes, we will update this page and the date at the top. Important changes will also be announced in the game's store page notes.</p>
 </main>
 </body>
